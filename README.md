@@ -27,7 +27,7 @@ cd ios && pod install
 ```ts
 import { Intunix, IntunixForm } from '@intunix/react-native';
 
-Intunix.initialize('ck_your_client_key', { registerAll: true });
+Intunix.initialize('int_pk_xxx', { registerAll: true });
 
 Intunix.identify('user-42', { plan: 'pro' });    // on every login
 Intunix.reset();                                 // on logout
@@ -51,7 +51,7 @@ Each form can also be locked to light or dark in the console. To override from c
 (code wins over the console):
 
 ```ts
-Intunix.initialize('ck_your_client_key', { theme: 'auto' }); // 'auto' | 'light' | 'dark'
+Intunix.initialize('int_pk_xxx', { theme: 'auto' }); // 'auto' | 'light' | 'dark'
 Intunix.setTheme('dark');                                    // any time
 <IntunixForm form="post-order" theme="light" />
 ```
@@ -71,7 +71,7 @@ Right-to-left languages (Arabic, Persian, Hebrew, Urdu) lay out right to left na
 Responses carry the `language` they were answered in.
 
 ```ts
-Intunix.initialize('ck_your_client_key', { locale: 'bn' });  // the app's language
+Intunix.initialize('int_pk_xxx', { locale: 'bn' });  // the app's language
 Intunix.setLocale('pt-BR');                                  // any time; replaces the remembered choice
 <IntunixForm form="nps-q3" locale="ar" />                    // this form only
 ```
